@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kotla Vishnuvardhan Reddy | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#0b1026;
+  color:#e8eaff;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(10,15,45,0.9);
+  backdrop-filter: blur(10px);
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  justify-content:center;
+  list-style:none;
+  padding:15px;
+}
+
+nav li{
+  margin:0 18px;
+}
+
+nav a{
+  color:#ffb6ff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* ================= HERO ================= */
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding-top:80px;
+  background:linear-gradient(135deg,#1e3a8a,#2563eb,#9333ea);
+}
+
+.hero-content{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* ================= PROFILE IMAGE ================= */
+.profile-pic{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  border:5px solid #ffb6ff;
+  object-fit:cover;
+  box-shadow:0 0 30px #ffb6ff;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:2.6rem;
+  color:#ffffff;
+}
+
+.hero p{
+  font-size:1.2rem;
+  color:#c7d2ff;
+}
+
+/* ================= SECTIONS ================= */
+section{
+  padding:100px 12%;
+}
+
+h2{
+  text-align:center;
+  font-size:2.2rem;
+  margin-bottom:40px;
+  color:#ffb6ff;
+}
+
+/* ================= CARDS ================= */
+.card{
+  background:rgba(255,255,255,0.08);
+  padding:28px;
+  border-radius:18px;
+  box-shadow:0 0 30px rgba(125,249,255,0.15);
+}
+
+.card h3{
+  color:#7df9ff;
+  margin-bottom:10px;
+}
+
+.card a{
+  color:#7df9ff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* ================= GRID ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+/* ================= SKILLS ================= */
+.skill{
+  display:inline-block;
+  margin:6px;
+  padding:10px 16px;
+  border-radius:22px;
+  background:linear-gradient(135deg,#7df9ff,#ffb6ff);
+  color:#0b1026;
+  font-weight:600;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#05081f;
+  color:#c7d2ff;
+  text-align:center;
+  padding:30px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  section{ padding:80px 6%; }
+  .hero h1{ font-size:2rem; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#skills">Skills</a></li>
+  <li><a href="#projects">Projects</a></li>
+  <li><a href="#training">Training</a></li>
+  <li><a href="#certificates">Certificates</a></li>
+  <li><a href="#resume">Resume</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+<div class="hero-content">
+<img src="https://github.com/Saitharun8080/vishnu/blob/main/WhatsApp%20Image%202026-01-31%20at%2012.48.34.jpeg?raw=true"
+     class="profile-pic">
+<h1>Kotla Vishnuvardhan Reddy</h1>
+<p>Aspiring Cloud Engineer</p>
+<p>Turning effort into skill, step by step</p>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>
+I am an aspiring Cloud Engineer with a strong foundation in computer science
+and a deep interest in cloud computing and modern software systems.
+I focus on consistent learning, hands-on practice, and long-term growth.
+</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="card">
+<span class="skill">C</span>
+<span class="skill">C++</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Python</span>
+<span class="skill">AWS services</span>
+<span class="skill">Kubernetes</span>
+<span class="skill">Docker</span>
+<span class="skill">Git</span>
+<span class="skill">GitHub</span>
+<span class="skill">MySQL</span>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Learning Management System (LMS)</h3>
+<p>
+Developed a cloud-based LMS to manage digital learning content.
+Deployed on AWS EC2 with Amazon S3 for secure storage.
+</p>
+</div>
+
+<div class="card">
+<h3>Trivia Bot – Quiz Application</h3>
+<p>
+Built an interactive quiz application with real-time scoring and feedback.
+</p>
+<a href="https://github.com/codespaces?repository_id=1146490308" target="_blank">
+🔗 View Project on GitHub
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- TRAINING -->
+<section id="training">
+<h2>Training</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Advanced Data Structures</h3>
+<p>
+Training on trees, graphs, hashing, and algorithm optimization with focus
+on time and space complexity.
+</p>
+</div>
+
+<div class="card">
+<h3>AWS Academy – Cloud Architecting</h3>
+<p>
+Hands-on training on AWS services including EC2, S3, and IAM.
+</p>
+</div>
+
+<div class="card">
+<h3>Python towards ML/AI</h3>
+<p>
+Professional training on Python programming and introductory ML concepts.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+<h2>Certificates</h2>
+<div class="grid">
+
+<div class="card">
+<strong>AWS Academy Graduate – Cloud Architecting</strong>
+<p>Issued: January 2026</p>
+<a href="https://www.credly.com/go/0KnjxX5D" target="_blank">🔗 View Badge</a>
+</div>
+
+<div class="card">
+<strong>Python towards ML/AI</strong>
+<img src="images/python-ml-ai-certificate.png"
+     style="width:100%;margin-top:15px;border-radius:12px;">
+</div>
+
+<div class="card">
+<strong>Responsive Web Design – freeCodeCamp</strong>
+<a href="https://freecodecamp.org/certification/fccfe7f0bce-b3a2-4c82-bbf8-17c4e160e67a/responsive-web-design"
+   target="_blank">
+🔗 View Certificate
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- RESUME (CLICK TO OPEN) -->
+<section id="resume">
+<h2 style="cursor:pointer;" onclick="toggleResume()">Resume ▼</h2>
+
+<div id="resumeContent" style="display:none;">
+<div class="grid">
+
+<div class="card">
+<h3>Programming & Data Structures</h3>
+<p>
+Strong foundation in C, C++, JavaScript, and Python with advanced knowledge
+of data structures and algorithmic problem solving.
+</p>
+</div>
+
+<div class="card">
+<h3>Cloud & DevOps</h3>
+<p>
+Hands-on experience with AWS EC2, S3, Docker, Git, and GitHub, focusing on
+scalable and maintainable cloud-based solutions.
+</p>
+</div>
+
+<div class="card">
+<h3>Web & Professional Skills</h3>
+<p>
+Skilled in HTML, CSS, and responsive design with a disciplined learning
+approach and continuous improvement mindset.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Email: Vishnuvardhanreddykotla946@gmail.com</p>
+<p>LinkedIn: linkedin.com/in/vishnu-vardhan4</p>
+<p>GitHub: github.com/vishnu</p>
+<p>Phone: +91 93474 20438</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Kotla Vishnuvardhan Reddy</p>
+<p>Personal Portfolio</p>
+</footer>
+
+<script>
+function toggleResume(){
+  const content = document.getElementById("resumeContent");
+  content.style.display = content.style.display === "none" ? "block" : "none";
+}
+</script>
+
+</body>
+</html>
